@@ -1,14 +1,15 @@
 # Hi, I'm Ram Ganesh 👋
 
-### AI-First Product Engineer & CS Student
-I build optimized, full-stack applications with a focus on LLM orchestration, automated data pipelines, and startup velocity. I treat engineering as a system for solving real-world product problems.
+### Computer Science Student & Product-Driven Full-Stack Developer
+
+I build scalable web applications, explore automated AI workflows, and design functional SaaS products. I focus on clean architecture, type safety, and fast iteration loops.
 
 ---
 
 ## ⚡ Current Focus
-- 🛠️ **Core Infrastructure:** Architecting robust full-stack apps using Next.js, TypeScript, and Node.js.
-- 🤖 **Applied AI:** Integrating LLM APIs to build production workflows, prompt pipelines, and autonomous micro-SaaS.
-- 💾 **Data Engineering:** Optimizing database schemas, indexing, and vector embeddings for retrieval systems.
+- 🏗️ Refining full-stack architectures for multi-tenant SaaS systems.
+- 🤖 Integrating LLMs and Vector Databases into practical user workflows.
+- 🧪 Learning performance optimization patterns in distributed backend applications.
 
 ---
 
@@ -16,34 +17,34 @@ I build optimized, full-stack applications with a focus on LLM orchestration, au
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Frontend** | React, Next.js, TailwindCSS, TypeScript, HTML5/CSS3 |
-| **Backend & Databases** | Node.js, Express, MongoDB, PostgreSQL, Prisma, RESTful APIs |
-| **AI & Automation** | OpenAI API, LangChain, Vector DBs, GitHub Actions, Vercel |
+| **Frontend** | TypeScript, React, Next.js, Tailwind CSS, Shadcn UI |
+| **Backend & DB** | Node.js, Express, PostgreSQL, Prisma, Redis |
+| **AI & Tooling** | OpenAI API, LangChain, Git, Docker, Postman |
+| **Deployment** | Vercel, Supabase, AWS (S3/EC2) |
 
 ---
 
-## 🏗️ Featured Projects
+## 🚀 Featured Projects
 
-### 🚀 [Shopease](https://github.com/ramganesh1201/Shopease) 
-*Full-Stack E-Commerce Infrastructure*
-- Developed an optimized digital storefront with state-driven cart mechanics and secure checkout configurations.
-- Engineered a robust backend API utilizing Express and MongoDB with structured relational document schemas.
-- **Stack:** JavaScript, React, Node.js, Express, MongoDB.
+### 🛍️ ShopEase — Scalable E-Commerce Engine
+*A robust, full-stack e-commerce system built to handle state management, dynamic checkout pipelines, and relational product structures.*
+- **Tech Stack:** TypeScript, Next.js, Prisma, PostgreSQL
+- [📂 View Repository](https://github.com/ramganesh1201/shopease) 
 
-### 🌐 [Engineering Hub](https://portfolio-lime-gamma-49.vercel.app/)
-*Personal Architectural Space*
-- Built a minimal, performance-optimized workspace showcasing live deployments, interactive system experiments, and technical notes.
-- **Stack:** Next.js, TypeScript, TailwindCSS, Vercel.
-
----
-
-## 📊 Performance Metrics
-![Ram's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ramganesh1201&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ramganesh1201&layout=compact&theme=dark)
+### 💼 Portfolio Engine
+*A highly optimized, performant personal showcase highlighting responsive interfaces and clean component composition.*
+- **Tech Stack:** React, Tailwind CSS, Framer Motion
+- [📂 View Repository](https://github.com/ramganesh1201/portfolio)
 
 ---
 
-## 📬 Let's Collaborate
-- **LinkedIn:** [vemula-ram-ganesh](https://www.linkedin.com/in/vemula-ram-ganesh)
-- **Email:** [ramvemula334@gmail.com](mailto:ramvemula334@gmail.com)
-- **Portfolio:** [portfolio-lime-gamma-49.vercel.app](https://portfolio-lime-gamma-49.vercel.app/)
+## 📊 GitHub Ecosystem
+
+![Ram Ganesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ramganesh1201&show_icons=true&theme=dark&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ramganesh1201&layout=compact&theme=dark&hide_border=true)
+
+---
+
+## 🤝 Connect With Me
+- **LinkedIn:** www.linkedin.com/in/vemula-ram-ganesh
+- **Email:** ramsr3741@gmail.com
