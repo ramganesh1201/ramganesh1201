@@ -1,27 +1,14 @@
 # Hi, I'm Ram Ganesh 👋
 
-### Computer Science Student & AI-First Product Engineer
-I build full-stack web applications, focusing on AI model orchestration, seamless user experiences, and startup velocity. I treat engineering as a system for solving real-world problems.
+### AI-First Product Engineer & CS Student
+I build optimized, full-stack applications with a focus on LLM orchestration, automated data pipelines, and startup velocity. I treat engineering as a system for solving real-world product problems.
 
 ---
 
 ## ⚡ Current Focus
-- 🛠️ Engineering robust full-stack applications using Next.js, TypeScript, and Node.js.
-- 🤖 Integrating LLM APIs to build automated workflows and micro-SaaS utilities.
-- 🚀 Exploring database architecture, query optimization, and vector embeddings.
-
----
-
-## 🏗️ Featured Projects
-
-### 🛍️ [Shopease](https://github.com/ramganesh1201/shopease)
-**Full-Stack E-Commerce Infrastructure**
-* Built a highly responsive storefront featuring state-driven cart mechanics and secure checkout capabilities.
-* **Stack:** JavaScript, React, Node.js, Express, MongoDB.
-
-### 🌐 [Portfolio](https://github.com/ramganesh1201/portfolio)
-**Personal Engineering Hub**
-* A clean, optimized space showcasing live deployments, technical write-ups, and architectural experiments.
+- 🛠️ **Core Infrastructure:** Architecting robust full-stack apps using Next.js, TypeScript, and Node.js.
+- 🤖 **Applied AI:** Integrating LLM APIs to build production workflows, prompt pipelines, and autonomous micro-SaaS.
+- 💾 **Data Engineering:** Optimizing database schemas, indexing, and vector embeddings for retrieval systems.
 
 ---
 
@@ -30,19 +17,33 @@ I build full-stack web applications, focusing on AI model orchestration, seamles
 | Layer | Technologies |
 | :--- | :--- |
 | **Frontend** | React, Next.js, TailwindCSS, TypeScript, HTML5/CSS3 |
-| **Backend & DB** | Node.js, Express, MongoDB, RESTful APIs |
-| **AI & Tools** | OpenAI API, Git, GitHub Actions, Vercel, Postman |
+| **Backend & Databases** | Node.js, Express, MongoDB, PostgreSQL, Prisma, RESTful APIs |
+| **AI & Automation** | OpenAI API, LangChain, Vector DBs, GitHub Actions, Vercel |
 
 ---
 
-## 📊 GitHub Analytics
+## 🏗️ Featured Projects
 
-![Ram's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ramganesh1201&show_icons=true&theme=dark&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ramganesh1201&layout=compact&theme=dark&hide_border=true)
+### 🚀 [Shopease](https://github.com/ramganesh1201/Shopease) 
+*Full-Stack E-Commerce Infrastructure*
+- Developed an optimized digital storefront with state-driven cart mechanics and secure checkout configurations.
+- Engineered a robust backend API utilizing Express and MongoDB with structured relational document schemas.
+- **Stack:** JavaScript, React, Node.js, Express, MongoDB.
+
+### 🌐 [Engineering Hub](https://portfolio-lime-gamma-49.vercel.app/)
+*Personal Architectural Space*
+- Built a minimal, performance-optimized workspace showcasing live deployments, interactive system experiments, and technical notes.
+- **Stack:** Next.js, TypeScript, TailwindCSS, Vercel.
 
 ---
 
-## 📬 Let's Connect
-- **LinkedIn:** www.linkedin.com/in/vemula-ram-ganesh
-- **Email:** ramvemula334@gmail.com
-- **Portfolio:** https://portfolio-lime-gamma-49.vercel.app/
+## 📊 Performance Metrics
+![Ram's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ramganesh1201&show_icons=true&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ramganesh1201&layout=compact&theme=dark)
+
+---
+
+## 📬 Let's Collaborate
+- **LinkedIn:** [vemula-ram-ganesh](https://www.linkedin.com/in/vemula-ram-ganesh)
+- **Email:** [ramvemula334@gmail.com](mailto:ramvemula334@gmail.com)
+- **Portfolio:** [portfolio-lime-gamma-49.vercel.app](https://portfolio-lime-gamma-49.vercel.app/)
