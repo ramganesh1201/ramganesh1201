@@ -36,7 +36,7 @@ I build scalable web applications, explore automated AI workflows, and design fu
 ### 🛍️ ShopEase — Scalable E-Commerce Engine
 *A robust, full-stack e-commerce system built to handle state management, dynamic checkout pipelines, and relational product structures.*
 - **Tech Stack:** TypeScript, Next.js, Prisma, PostgreSQL
-- [📂 View Repository](https://github.com/ramganesh1201/ShopEase) | [🌐 Live Demo](https://shopease.vercel.app)
+- [📂 View Repository](https://github.com/ramganesh1201/ShopEase) | [🌐 Live Demo](https://shopeasec.netlify.app/)
 
 ---
 
