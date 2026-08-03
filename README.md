@@ -26,16 +26,24 @@ I build scalable web applications, explore automated AI workflows, and design fu
 
 ## 🚀 Featured Projects
 
+### ⚡ SyncRole
+*Role-Based Access Control & Sync Management System built for managing complex user permissions and real-time state synchronization.*
+- **Tech Stack:** TypeScript, React, Node.js, Express, PostgreSQL
+- [📂 View Repository](https://github.com/ramganesh1201/SyncRole) | [🌐 Live Demo](https://syncrole.vercel.app)
+
+---
+
 ### 🛍️ ShopEase — Scalable E-Commerce Engine
 *A robust, full-stack e-commerce system built to handle state management, dynamic checkout pipelines, and relational product structures.*
 - **Tech Stack:** TypeScript, Next.js, Prisma, PostgreSQL
-- [📂 View Repository](https://github.com/ramganesh1201/shopease) 
+- [📂 View Repository](https://github.com/ramganesh1201/ShopEase) | [🌐 Live Demo](https://shopease.vercel.app)
+
+---
 
 ### 💼 Portfolio Engine
 *A highly optimized, performant personal showcase highlighting responsive interfaces and clean component composition.*
 - **Tech Stack:** React, Tailwind CSS, Framer Motion
-- [📂 View Repository](https://github.com/ramganesh1201/portfolio)
-
+- [📂 View Repository](https://github.com/ramganesh1201/Portfolio) | [🌐 Live Demo](https://ramganesh.vercel.app)
 ---
 ## 📊 GitHub Ecosystem
 
