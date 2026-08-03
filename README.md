@@ -37,12 +37,16 @@ I build scalable web applications, explore automated AI workflows, and design fu
 - [📂 View Repository](https://github.com/ramganesh1201/portfolio)
 
 ---
-
 ## 📊 GitHub Ecosystem
 
-![GitHub Followers](https://img.shields.io/github/followers/ramganesh1201?style=for-the-badge&color=0969da&labelColor=161b22)
-![GitHub Total Stars](https://img.shields.io/github/stars/ramganesh1201?style=for-the-badge&color=e3b341&labelColor=161b22)
-![GitHub Profile Views](https://komarev.com/ghpvc/?username=ramganesh1201&color=blueviolet&style=for-the-badge)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ramganesh1201&theme=github-compact" alt="Ram Ganesh's GitHub Activity Graph" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ramganesh1201&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ramganesh1201&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
+</p>
 
 ---
 
