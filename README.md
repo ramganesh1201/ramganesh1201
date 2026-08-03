@@ -43,7 +43,7 @@ I build scalable web applications, explore automated AI workflows, and design fu
 ### 💼 Portfolio Engine
 *A highly optimized, performant personal showcase highlighting responsive interfaces and clean component composition.*
 - **Tech Stack:** React, Tailwind CSS, Framer Motion
-- [📂 View Repository](https://github.com/ramganesh1201/Portfolio) | [🌐 Live Demo](https://ramganesh.vercel.app)
+- [📂 View Repository](https://github.com/ramganesh1201/Portfolio) | [🌐 Live Demo](https://portfolio-lime-gamma-49.vercel.app/)
 ---
 ## 📊 GitHub Ecosystem
 
