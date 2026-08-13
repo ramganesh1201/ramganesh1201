@@ -51,13 +51,20 @@ I build scalable web applications, explore automated AI workflows, and design fu
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ramganesh1201&theme=github-compact" alt="Ram Ganesh's GitHub Activity Graph" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ramganesh1201&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ramganesh1201&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
-</p>
-
 ---
 
 ## 🤝 Connect With Me
-- **LinkedIn:** www.linkedin.com/in/vemula-ram-ganesh
-- **Email:** ramsr3741@gmail.com
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vemula-ram-ganesh" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:ramsr3741@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/ramganesh1201" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
